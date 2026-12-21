@@ -296,8 +296,8 @@ export default function EventsTabs({ eventsData }: { eventsData: EventsData }) {
               <h3 className="text-base font-bold text-white">Noch mehr Gäste? Kein Problem.</h3>
               <ul className="flex flex-col gap-2" role="list">
                 {[
-                  { label: 'Weitere Frühstücksetagere für 2 Erwachsene + 1 Kind', preis: '38 €' },
-                  { label: 'Zusätzlicher Kinder-Frühstücksteller', preis: '8 €' },
+                  { label: 'Weitere Frühstücksetagere für 2 Erwachsene + 1 Kind', preis: '39 €' },
+                  { label: 'Zusätzlicher Kinder-Frühstücksteller', preis: '9 €' },
                 ].map(extra => (
                   <li key={extra.label} className="flex items-center justify-between gap-4 text-sm">
                     <span className="text-white/80">{extra.label}</span>
