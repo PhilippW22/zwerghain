@@ -240,8 +240,8 @@ export default function KontaktForm({ blockedSundays }: { blockedSundays: string
     if (form.anlass === 'fruehstueck') {
       if (!form.fs_sonntag) {
         e.fs_sonntag = 'Bitte einen Sonntag wählen.'
-      } else if (!isDateSunday(form.fs_sonntag)) {
-        e.fs_sonntag = 'Bitte einen Sonntag auswählen.'
+      //} else if (!isDateSunday(form.fs_sonntag)) {
+      //  e.fs_sonntag = 'Bitte einen Sonntag auswählen.'
       } else if (blockedSundays.includes(form.fs_sonntag)) {
         e.fs_sonntag = 'Dieser Sonntag ist leider bereits ausgebucht. Bitte wählt einen anderen Termin.'
       }

@@ -311,7 +311,7 @@ Anlass & Wünsche: ${nachricht || '–'}
     if (!sonntag || !/^\d{4}-\d{2}-\d{2}$/.test(sonntag)) return err('Ungültiges Datum.')
     if (!isValidDate(sonntag)) return err('Ungültiges Datum.')
     if (!isNotInPast(sonntag)) return err('Datum liegt in der Vergangenheit.')
-    if (!isDateSunday(sonntag)) return err('Bitte einen Sonntag wählen.')
+    // if (!isDateSunday(sonntag)) return err('Bitte einen Sonntag wählen.')
     if (BLOCKED_SUNDAYS.includes(sonntag)) return err('Dieser Sonntag ist nicht verfügbar.')
     if (!ALLOWED_FS_ANKUNFT.includes(ankunft)) return err('Ungültige Ankunftszeit.')
     if (!isValidPersonCount(erwachsene, 1)) return err('Ungültige Erwachsenenanzahl.')
