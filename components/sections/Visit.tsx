@@ -73,6 +73,7 @@ export default async function Visit() {
 
           {/* Kontakt-Buttons */}
           <div className="flex flex-wrap gap-3 mt-2">
+            {/*
             <a
               href="tel:+4917647624019"
               className="inline-flex items-center gap-2 bg-brand-green text-white px-5 py-3 rounded-2xl text-sm font-medium hover:bg-brand-green/90 transition-colors focus-visible:ring-2 focus-visible:ring-brand-green focus-visible:ring-offset-2"
@@ -82,6 +83,7 @@ export default async function Visit() {
               </svg>
               0176 / 476 24 019
             </a>
+            */}
             <a
               href="mailto:hallo@zwerghain.com"
               className="inline-flex items-center gap-2 bg-white text-brand-green border-2 border-brand-green px-5 py-3 rounded-2xl text-sm font-medium hover:bg-brand-green hover:text-white transition-colors focus-visible:ring-2 focus-visible:ring-brand-green focus-visible:ring-offset-2"

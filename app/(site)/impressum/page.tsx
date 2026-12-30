@@ -24,12 +24,14 @@ export default function ImpressumPage() {
             <span className="font-medium text-gray-900">Zwerghain Kindercafé & Partylocation</span>
             <span>Baseler Str. 2</span>
             <span>12205 Berlin</span>
+            {/*
             <span>
               Telefon:{' '}
               <a href="tel:+4917647624019" className="text-brand-green hover:underline">
                 0176 / 476 24 019
               </a>
             </span>
+            */}
             <span>
               E-Mail:{' '}
               <a href="mailto:hallo@zwerghain.com" className="text-brand-green hover:underline">

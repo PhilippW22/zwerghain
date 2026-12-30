@@ -121,12 +121,14 @@ export default function BarrierefreiheitPage() {
                 hallo@zwerghain.com
               </a>
             </span>
+            {/*
             <span>
               Telefon:{' '}
               <a href="tel:+4917647624019" className="text-brand-green hover:underline">
                 0176 / 476 24 019
               </a>
             </span>
+            */}
           </address>
         </section>
 

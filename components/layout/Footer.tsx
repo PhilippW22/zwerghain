@@ -18,6 +18,7 @@ export default async function Footer() {
           <address className="not-italic flex flex-col gap-2 text-sm text-white/90">
             <p className="font-semibold text-white">Zwerghain</p>
             <p>Baseler Str. 2<br />12205 Berlin</p>
+            {/*
             <p>
               <a
                 href="tel:+4917647624019"
@@ -27,6 +28,7 @@ export default async function Footer() {
                 0176 / 476 24 019
               </a>
             </p>
+            */}
             <p>
               <a
                 href="mailto:hallo@zwerghain.com"

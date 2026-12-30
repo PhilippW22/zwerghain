@@ -50,12 +50,14 @@ export default function DatenschutzPage() {
                 hallo@zwerghain.com
               </a>
             </span>
+            {/*
             <span>
               Telefon:{' '}
               <a href="tel:+4917647624019" className="text-brand-green hover:underline">
                 0176 / 476 24 019
               </a>
             </span>
+            */}
           </address>
           <p className="text-xs text-gray-500">
             Es ist kein Datenschutzbeauftragter bestellt. Für Datenschutzanfragen wenden
